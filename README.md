@@ -4,7 +4,7 @@ Uma aplicação Pokedex que consome a PokeAPI onde é possível navegar e pesqui
 
 ## 🎥 Demonstração
 
-<video controls src="pokemon.mp4" title="Title"></video>
+https://github.com/user-attachments/assets/6cbacbd8-6d76-46b2-a107-47cb62ca4296
 
 ---
 
@@ -25,6 +25,7 @@ A aplicação utiliza a [PokéAPI](https://pokeapi.co/) pública para buscar os 
 As requisições são feitas utilizando a função nativa `fetch` através de uma camada de serviço, tirando proveito do sistema de cache embutido do Next.js (com revalidação a cada 24 horas). Isso evita múltiplas requisições repetidas na rede e melhora consideravelmente a performance da Pokedex.
 
 Os dados do Pokémon (como nome, tipos, imagens/sprites, altura, peso e atributos) são carregados baseados em buscas pelo ID ou pelo nome.
+A URL base para consumo é https://pokeapi.co/api/v2/pokemon/{id}.
 
 ## 🛠️ Como Executar o Projeto
 
@@ -38,7 +39,7 @@ Siga os passos abaixo para rodar o projeto localmente na sua máquina.
 1. Clone o repositório
 
 ```bash
-git clone <https://github.com/rigobertto/pokedex-web.git>
+git clone <https://github.com/rigobertto/pokedex.git>
 ```
 
 2. Instale as dependências do projeto:
